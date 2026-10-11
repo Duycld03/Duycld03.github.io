@@ -47,7 +47,7 @@ Duycld03.github.io/
 │   ├── content.config.ts       # Astro Content Collections schema (Zod)
 │   ├── content/
 │   │   └── projects/           # Markdown project entries
-│   │       ├── techdaily.md
+│       ├── deeppace.md
 │   │       ├── motellease.md
 │   │       └── boarding-house-booking.md
 │   ├── data/

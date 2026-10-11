@@ -66,7 +66,7 @@ export const profile = {
       role: "Fullstack Software Engineer",
       company: "Independent & Open Source",
       description:
-        "Architected micro-learning platform TechDaily (.NET 10 + Nuxt 4) and lease management systems with strict spec-driven engineering practices.",
+        "Architected deliberate practice platform DeepPace (.NET 10 + Nuxt 4) and lease management systems with strict spec-driven engineering practices.",
       technologies: ["C#", "ASP.NET Core", "Nuxt 4", "PostgreSQL", "Docker"],
     },
     {
