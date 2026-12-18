@@ -1,7 +1,7 @@
 ---
 title: "DeepPace"
-description: "Active recall & deliberate practice platform built with .NET 10 Clean Architecture, Nuxt 4, PostgreSQL (pgvector), Gemini structured JSON synthesis, SM-2 spaced repetition, and 1,000+ automated tests."
-tags: ["ASP.NET Core (.NET 10)", "Clean Architecture", "Nuxt 4", "pgvector", "Gemini API", "xUnit & Vitest", "Docker"]
+description: "Active recall & deliberate practice platform built with .NET Clean Architecture, Nuxt, PostgreSQL (pgvector), Gemini structured JSON synthesis, SM-2 spaced repetition, and 1,000+ automated tests."
+tags: ["ASP.NET Core", "Clean Architecture", "Nuxt", "pgvector", "Gemini API", "xUnit & Vitest", "Docker"]
 repoUrl: "https://github.com/Duycld03/techdaily"
 demoUrl: "https://deeppace.mersly.com"
 featured: true

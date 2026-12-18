@@ -17,7 +17,7 @@ export const profile = {
   handle: "Duycld03",
   role: "Software Engineer",
   tagline:
-    "Software Engineer specializing in ASP.NET Core (.NET 10), TypeScript, Vue / Nuxt, React, and PostgreSQL.",
+    "Software Engineer specializing in ASP.NET Core (.NET), TypeScript, Vue / Nuxt, React, and PostgreSQL.",
   status: "Available for new opportunities",
   location: "Can Tho, Vietnam",
   avatarUrl: "https://github.com/Duycld03.png",
@@ -30,7 +30,7 @@ export const profile = {
       category: "Backend & Systems",
       skills: [
         "C#",
-        "ASP.NET Core (.NET 10)",
+        "ASP.NET Core",
         "Clean Architecture",
         "Entity Framework Core",
         "Node.js / Express.js",
