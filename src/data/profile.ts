@@ -72,7 +72,7 @@ export const profile = {
       role: "Geospatial Data Processing",
       company: "Aero Asahi Viet Nam (Project: Oruso)",
       description:
-        "Processed, cleaned, and validated large-scale spatial datasets to meet strict accuracy standards for Japanese GIS specifications; executed validation pipelines to detect topology anomalies, attribute discrepancies, and coordinate alignment errors.",
+        "Processed and reviewed GIS spatial datasets to meet strict accuracy standards for Japanese client deliverables, checking map data for coordinate, attribute, and boundary discrepancies.",
       technologies: ["Spatial Data", "GIS Validation", "Topology QA"],
     },
     {
