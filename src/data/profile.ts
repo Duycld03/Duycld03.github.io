@@ -62,6 +62,7 @@ export const profile = {
         "Vitest",
         "Gemini API",
         "Docker",
+        "Nginx",
         "GitHub Actions (CI/CD)",
       ],
     },
