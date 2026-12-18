@@ -80,7 +80,7 @@ export const profile = {
       role: "Frontend Developer Intern",
       company: "UTA Solution (Project: Pago)",
       description:
-        "Developed responsive user interfaces for an agricultural production management web platform; built interactive harvest-analytics visualization widgets and assisted in evaluating computer vision models for early pest detection.",
+        "Developed and optimized React web interfaces for an agricultural production management platform, built agricultural data visualization and process management features, and participated in developing an AI pest-detection model.",
       technologies: ["React", "Tailwind CSS", "Data Visualization"],
     },
     {

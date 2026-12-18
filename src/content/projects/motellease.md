@@ -7,4 +7,4 @@ featured: true
 order: 2
 ---
 
-A 4-role rental management platform (Tenant, Landlord, Staff, Admin) built with Clean Architecture: PostGIS radius and bounding-box search indexed via GiST, automated monthly utility billing with QuestPDF vector invoices, SignalR realtime notifications, and HMAC-SHA512 MoMo/VNPay webhooks with idempotent transaction ledgers verified across 211 automated tests (144 xUnit + 67 Vitest).
+A 4-role rental management platform (Tenant, Landlord, Staff, Admin) built with Clean Architecture: PostGIS radius and bounding-box search indexed via GiST, automated monthly utility billing with QuestPDF vector invoices, SignalR realtime notifications, and HMAC-verified MoMo (SHA-256) / VNPay (SHA-512) IPN webhooks with idempotent transaction ledgers verified across 211 automated tests (144 xUnit + 67 Vitest).
