@@ -2,7 +2,7 @@
 title: "DeepPace"
 description: "Deliberate practice platform built with ASP.NET Core Clean Architecture, Nuxt, PostgreSQL (pgvector), PBKDF2 + rotating JWT refresh-token auth, Gemini structured JSON synthesis, Nginx/Docker deployment, and 2,130 automated tests."
 tags: ["ASP.NET Core", "Clean Architecture", "PostgreSQL", "pgvector", "Nuxt", "Docker & Nginx", "922 xUnit + 1,208 Vitest"]
-repoUrl: "https://github.com/Duycld03/techdaily"
+repoUrl: "https://github.com/Duycld03/DeepPace"
 demoUrl: "https://deeppace.mersly.com"
 featured: true
 order: 1
